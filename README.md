@@ -6,10 +6,10 @@
 
 <br>
 
-<a href="https://matheus-samuel-dev.github.io/Portfolio/">
-  <img src="https://img.shields.io/badge/PORTFÓLIO-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+<a href="https://matheus-samuel-projetos.supertarragon256.chatgpt.site/">
+  <img src="https://img.shields.io/badge/PORTFÓLIO-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio de demonstrações"/>
 </a>
-<a href="https://linkedin.com/in/matheus-samuel-dev">
+<a href="https://www.linkedin.com/in/matheus-samuel-dev/">
   <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="mailto:matheussamuel05@gmail.com">
@@ -22,6 +22,21 @@
 <img src="https://img.shields.io/badge/Foco-Back--end%20Java-0EA5E9?style=flat-square"/>
 
 </div>
+
+---
+
+## 🖥️ Demonstrações interativas
+
+[**Explorar os quatro sistemas**](https://matheus-samuel-projetos.supertarragon256.chatgpt.site/) · [Site pessoal](https://matheus-samuel-dev.github.io/Portfolio/)
+
+Teste as interfaces React com dados fictícios, sem criar conta. Cada repositório inclui o código da interface e da API em Java com Spring Boot.
+
+| Projeto | Demonstração | Código-fonte |
+| --- | --- | --- |
+| **HelpDesk** · Chamados de suporte | [Testar HelpDesk](https://matheus-samuel-projetos.supertarragon256.chatgpt.site/helpdesk/) | [Ver código](https://github.com/matheus-samuel-dev/sistema-helpdesk) |
+| **LogiTrack** · Gestão de entregas | [Testar LogiTrack](https://matheus-samuel-projetos.supertarragon256.chatgpt.site/logitrack/) | [Ver código](https://github.com/matheus-samuel-dev/sistema-gestao-entregas) |
+| **HealthCare** · Gestão hospitalar | [Testar HealthCare](https://matheus-samuel-projetos.supertarragon256.chatgpt.site/hospital/) | [Ver código](https://github.com/matheus-samuel-dev/sistema-gestao-hospitalar) |
+| **PlaySpace** · Reserva de quadras | [Testar PlaySpace](https://matheus-samuel-projetos.supertarragon256.chatgpt.site/playspace/) | [Ver código](https://github.com/matheus-samuel-dev/sistema-reserva-quadras) |
 
 ---
 
@@ -67,7 +82,7 @@ Gosto de transformar conceitos em sistemas funcionais, buscando aplicar boas pr�
 
 ---
 
-## 🚀 Projetos em Destaque
+## 🚀 Outros projetos em destaque
 
 <table>
 <tr>
@@ -87,8 +102,8 @@ O sistema utiliza automação de navegador, gera screenshots, identifica problem
 
 <!-- AI WEB AUDITOR -->
 
-<a href="https://ai-web-auditor.18.231.73.103.sslip.io/">
-  <img src="https://img.shields.io/badge/DEMONSTRAÇÃO-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+<a href="https://github.com/matheus-samuel-dev/ai-web-auditor#screenshots">
+  <img alt="Ver telas" src="https://img.shields.io/badge/VER%20TELAS-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <a href="https://github.com/matheus-samuel-dev/ai-web-auditor">
@@ -113,8 +128,8 @@ Possui monitoramento automatizado, dashboards, histórico operacional, autentica
 
 <!-- PULSEOPS -->
 
-<a href="https://pulse-ops.18.231.73.103.sslip.io/">
-  <img src="https://img.shields.io/badge/DEMONSTRAÇÃO-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+<a href="https://github.com/matheus-samuel-dev/pulse-ops#executar-localmente">
+  <img alt="Executar localmente" src="https://img.shields.io/badge/EXECUTAR%20LOCALMENTE-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <a href="https://github.com/matheus-samuel-dev/pulse-ops">
@@ -141,8 +156,8 @@ O projeto possui regras de negócio transacionais, autenticação e autorizaçã
 
 <!-- ARENA PREDICT -->
 
-<a href="https://arena-predict.18-231-73-103.sslip.io/">
-  <img src="https://img.shields.io/badge/DEMONSTRAÇÃO-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+<a href="https://github.com/matheus-samuel-dev/arena-predict#screenshots">
+  <img alt="Ver telas" src="https://img.shields.io/badge/VER%20TELAS-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <a href="https://github.com/matheus-samuel-dev/arena-predict">
@@ -184,10 +199,6 @@ Possui dashboard, autenticação, API REST, interface responsiva e persistência
 <div align="center">
 
 ### 🔎 Outros projetos
-
-<a href="https://github.com/matheus-samuel-dev/sistema-helpdesk">
-  <img src="https://img.shields.io/badge/HelpDesk%20SaaS-2563EB?style=for-the-badge"/>
-</a>
 
 <a href="https://github.com/matheus-samuel-dev/sistema-gestao-financeira">
   <img src="https://img.shields.io/badge/Gestão%20Financeira-2563EB?style=for-the-badge"/>
@@ -268,11 +279,11 @@ Estou aberto a oportunidades de **Estágio e Desenvolvedor Júnior**, networking
 
 <br>
 
-<a href="https://matheus-samuel-dev.github.io/Portfolio/">
-  <img src="https://img.shields.io/badge/Portfólio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+<a href="https://matheus-samuel-projetos.supertarragon256.chatgpt.site/">
+  <img src="https://img.shields.io/badge/Portfólio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio de demonstrações"/>
 </a>
 
-<a href="https://linkedin.com/in/matheus-samuel-dev">
+<a href="https://www.linkedin.com/in/matheus-samuel-dev/">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
